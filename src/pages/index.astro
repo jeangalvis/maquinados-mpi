@@ -1,7 +1,12 @@
 ---
+import Hero from '@/components/hero.astro';
 import '../styles/global.css';
 // Component Imports
-import Button from '../components/Button.astro';
+import Menu from '@/components/menu.astro';
+import Servicio from '@/components/servicio.astro';
+import Nosotros from '@/components/nosotros.astro';
+import Contacto from '@/components/contacto.astro';
+import Footer from '@/components/footer.astro';
 
 // Full Astro Component Syntax:
 // https://docs.astro.build/basics/astro-components/
@@ -14,13 +19,17 @@ import Button from '../components/Button.astro';
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 		<link rel="icon" href="/favicon.ico" />
 		<meta name="generator" content={Astro.generator} />
-		<title>Astro + TailwindCSS</title>
+		<title>MPI</title>
 	</head>
 
 	<body>
-		<div class="grid place-items-center h-screen content-center">
-			<Button>Tailwind Button in Astro!</Button>
-			<a href="/markdown-page" class="p-4 underline">Markdown is also supported...</a>
+		<div class="bg-white">
+			<Menu />
+			<Hero />
+			<Servicio />
+			<Nosotros />
+			<Contacto />
+			<Footer />
 		</div>
 	</body>
 </html>

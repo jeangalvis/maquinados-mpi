@@ -1,0 +1,6 @@
+[
+  { "name": "Inicio", "href": "#inicio" },
+  { "name": "Servicios", "href": "#servicios" },
+  { "name": "Sobre Nosotros", "href": "#nosotros" },
+  { "name": "Contacto", "href": "#contacto" } 
+]

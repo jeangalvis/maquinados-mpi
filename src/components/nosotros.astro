@@ -1,0 +1,135 @@
+---
+import { Icon } from "astro-icon/components";
+
+const features = [
+  "Refacciones mecánicas urgentes",
+  "Soporte a mantenimiento y producción",
+  "Proyectos especiales y cambios de ingeniería",
+  "retrabajos y correcciones dimensionales",
+  "Fabricación local con tiempos cortos ",
+];
+---
+
+<section id="nosotros" class="bg-gray-100 py-20 lg:py-28">
+  
+  <!-- Bloque principal -->
+  <div class="mx-auto flex max-w-7xl flex-col items-center gap-12 px-6 lg:flex-row lg:gap-20">
+    
+    <!-- Imagen -->
+    <div class="w-full flex-1">
+      <div class="relative overflow-hidden rounded-2xl shadow-xl">
+        <img
+          src="/images/about-workshop.jpg"
+          alt="Interior de taller industrial con herramientas y piezas de precisión"
+          class="h-auto w-full object-cover"
+        />
+        <div class="absolute inset-0 rounded-2xl ring-1 ring-inset ring-black/10"></div>
+      </div>
+    </div>
+
+    <!-- Texto -->
+    <div class="flex-1">
+      <p class="mb-3 text-2xl font-semibold uppercase tracking-widest text-blue-600">
+        Sobre Nosotros
+      </p>
+
+      <h2 class="text-3xl font-bold tracking-tight text-gray-900 md:text-4xl">
+        Impulsando la industria
+      </h2>
+
+      <p class="mt-6 leading-relaxed text-gray-600">
+        Somos un taller industrial especializado en la fabricación,
+        reparación y mantenimiento de herramentales, dados, troqueles
+        y refacciones mecánicas, brindando soporte directo a la
+        industria manufacturera local.
+      </p>
+
+      <p class="mt-4 leading-relaxed text-gray-600">
+        Contamos con equipo de última generación y un equipo humano
+        altamente capacitado para atender las necesidades más exigentes
+        del sector industrial.
+      </p>
+
+      <!-- Características -->
+      <ul class="mt-8 grid grid-cols-1 gap-3 sm:grid-cols-2">
+        {features.map((feature) => (
+          <li class="flex items-center gap-3">
+            <Icon name="lucide:check-circle-2" class="h-5 w-5 text-blue-600" />
+            <span class="text-sm font-medium text-gray-900">
+              {feature}
+            </span>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </div>
+
+  <!-- Misión y Visión -->
+<!-- Misión y Visión -->
+<div class="mx-auto mt-24 max-w-7xl px-6">
+
+  <!-- Título decorativo opcional -->
+  <div class="mb-12 text-center">
+    <span class="text-sm font-semibold uppercase tracking-widest text-blue-600">
+      Filosofía Empresarial
+    </span>
+    <div class="mx-auto mt-3 h-1 w-16 rounded-full bg-blue-600"></div>
+  </div>
+
+  <div class="grid grid-cols-1 gap-10 md:grid-cols-2">
+
+    <!-- Misión -->
+    <div class="group relative overflow-hidden rounded-2xl bg-white p-10 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl">
+      
+      <!-- Barra superior decorativa -->
+      <div class="absolute left-0 top-0 h-1 w-full bg-blue-600"></div>
+
+      <div class="mb-6 flex items-center gap-4">
+        <div class="flex h-14 w-14 items-center justify-center rounded-xl bg-blue-100">
+          <Icon name="lucide:target" class="h-6 w-6 text-blue-600" />
+        </div>
+
+        <h3 class="text-3xl font-bold text-gray-900">
+          Misión
+        </h3>
+      </div>
+
+      <p class="leading-relaxed text-gray-600">
+        Satisfacer las necesidades de nuestros clientes mediante la asesoría y diseño
+        de soluciones industriales que superen sus expectativas, proporcionando un
+        servicio de alta calidad para el tratamiento y manipulación de materiales.
+        Operamos bajo un sistema robusto de aseguramiento de calidad basado en
+        estándares <span class="font-semibold text-gray-800">ISO 9000</span>, con un equipo altamente
+        calificado y comprometido con la mejora continua.
+      </p>
+    </div>
+
+    <!-- Visión -->
+    <div class="group relative overflow-hidden rounded-2xl bg-white p-10 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl">
+      
+      <!-- Barra superior decorativa -->
+      <div class="absolute left-0 top-0 h-1 w-full bg-blue-600"></div>
+
+      <div class="mb-6 flex items-center gap-4">
+        <div class="flex h-14 w-14 items-center justify-center rounded-xl bg-blue-100">
+          <Icon name="lucide:eye" class="h-6 w-6 text-blue-600" />
+        </div>
+
+        <h3 class="text-3xl font-bold text-gray-900">
+          Visión
+        </h3>
+      </div>
+
+      <p class="leading-relaxed text-gray-600">
+        Consolidarnos como una empresa referente en la industria metalmecánica
+        y sus periféricos, destacando por procesos eficientes y controles de calidad
+        que nos posicionen como líderes en la fabricación de piezas industriales.
+        Buscamos generar valor sostenible para clientes, proveedores, colaboradores
+        y accionistas, impulsando el desarrollo industrial de la región.
+      </p>
+    </div>
+
+  </div>
+</div>
+
+</section>

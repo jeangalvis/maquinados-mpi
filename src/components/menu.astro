@@ -1,0 +1,56 @@
+---
+import menuItems from '../data/menu.json';
+interface MenuItem {
+  name: string;
+  href: string;
+}
+
+const typedMenuItems = menuItems as MenuItem[];
+---
+
+<nav class="bg-white shadow-md fixed w-full top-0 z-50">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="flex justify-between items-center h-16">
+      
+      <!-- Logo -->
+      <a href="/" class="text-2xl font-bold text-blue-600">
+        Logo
+      </a>
+
+      <!-- Desktop Menu -->
+      <div class="hidden md:flex space-x-8 font-medium">
+        {typedMenuItems.map((item) => (
+          <a href={item.href} class="hover:text-blue-600 transition">
+            {item.name}
+          </a>
+        ))}
+      </div>
+
+      <!-- Mobile Button -->
+      <button id="menu-btn" class="md:hidden focus:outline-none">
+        ☰
+      </button>
+
+    </div>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+    {typedMenuItems.map((item) => (
+      <a href={item.href} class="block py-2">
+        {item.name}
+      </a>
+    ))}
+  </div>
+</nav>
+
+<script>
+  const btn = document.getElementById('menu-btn');
+  const menu = document.getElementById('mobile-menu');
+
+  if (btn && menu) {
+    btn.addEventListener('click', () => {
+      menu.classList.toggle('hidden');
+    });
+  }
+</script>
